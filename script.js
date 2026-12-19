@@ -14,14 +14,23 @@ navLinks.querySelectorAll("a").forEach((link) => {
 });
 
 const modal = document.querySelector(".video-modal");
+const videoFrame = modal.querySelector("iframe");
+const videoUrl = videoFrame.src;
+
 document.querySelectorAll("[data-video]").forEach((button) => {
-  button.addEventListener("click", () => modal.showModal());
+  button.addEventListener("click", () => {
+    videoFrame.src = videoUrl;
+    modal.showModal();
+  });
 });
 
-document.querySelector(".video-modal__close").addEventListener("click", () => {
+function closeVideo() {
+  videoFrame.src = "";
   modal.close();
-});
+}
+
+document.querySelector(".video-modal__close").addEventListener("click", closeVideo);
 
 modal.addEventListener("click", (event) => {
-  if (event.target === modal) modal.close();
+  if (event.target === modal) closeVideo();
 });
