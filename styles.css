@@ -279,6 +279,9 @@ a { color: inherit; text-decoration: none; }
 }
 
 .collaboration h3 {
+  min-height: 2.4em;
+  display: flex;
+  align-items: flex-end;
   margin: 0 0 14px;
   font-family: "Manrope", sans-serif;
   font-size: clamp(20px, 2vw, 29px);
@@ -602,6 +605,7 @@ footer > a:last-child { justify-self: end; }
     border-right: 0;
     border-top: 1px solid var(--rule);
   }
+  .collaboration h3 { min-height: 0; }
 
   .testimonial {
     min-height: 620px;
