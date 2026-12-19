@@ -467,7 +467,7 @@ footer {
   letter-spacing: -0.07em;
 }
 
-footer p { text-align: center; }
+footer p { text-align: center; text-transform: none; }
 footer > a:last-child { justify-self: end; }
 
 .video-modal {
