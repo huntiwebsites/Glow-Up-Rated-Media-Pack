@@ -303,7 +303,7 @@ a { color: inherit; text-decoration: none; }
 }
 
 .testimonial > .section-label h2 {
-  font-size: clamp(32px, 3.6vw, 48px);
+  font-size: clamp(24px, 2.7vw, 34px);
 }
 
 .testimonial blockquote {
