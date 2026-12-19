@@ -255,6 +255,10 @@ a { color: inherit; text-decoration: none; }
   padding: 72px 0 64px;
 }
 
+.collaboration > .section-label h2 {
+  font-size: clamp(32px, 3.5vw, 52px);
+}
+
 .collaboration__grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
